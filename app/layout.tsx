@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import "./globals.css";
+
 import { SessionProvider } from "@/comopent/provider/SessionProvider";
 import { getServerSession } from "@/service/getServerSession";
+
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Create Next App",

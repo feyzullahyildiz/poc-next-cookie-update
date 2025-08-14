@@ -1,7 +1,5 @@
-import React from 'react'
+import React from "react";
 
 export const useSession = () => {
-  return (
-    <div>useSession</div>
-  )
-}
+  return <div>useSession</div>;
+};
