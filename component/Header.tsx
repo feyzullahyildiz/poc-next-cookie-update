@@ -14,8 +14,8 @@ export const Header = () => {
   console.log("session", session);
 
   return (
-    <div className="bg-accent ">
-      <div className=" min-h-18 container mx-auto flex items-center justify-between">
+    <div className="bg-accent">
+      <div className="container mx-auto flex min-h-18 items-center justify-between">
         {session ? (
           <>
             <div>Hoşgeldin {session.accessToken}</div>
