@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
+import { Header } from "@/component/Header";
 import { SessionProvider } from "@/component/provider/SessionProvider";
 import { getServerSession } from "@/service/getServerSession";
 
 import "./globals.css";
-import { Header } from "@/component/Header";
 
 export const metadata: Metadata = {
   title: "Create Next App",
