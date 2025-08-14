@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 
-import { SessionProvider } from "@/comopent/provider/SessionProvider";
+import { SessionProvider } from "@/component/provider/SessionProvider";
 import { getServerSession } from "@/service/getServerSession";
 
 import "./globals.css";
+import { Header } from "@/component/Header";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -15,12 +16,15 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const session = await getServerSession();
-  console.log("session", session);
+  const mysession = await getServerSession();
+  console.log("RootLayout session", mysession);
   return (
     <html lang="en">
-      <body className={` antialiased`}>
-        <SessionProvider>{children}</SessionProvider>
+      <body className={`antialiased`}>
+        <SessionProvider session={mysession}>
+          <Header />
+          {children}
+        </SessionProvider>
       </body>
     </html>
   );
