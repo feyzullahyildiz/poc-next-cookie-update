@@ -4,5 +4,5 @@ import { cookies } from "next/headers";
 
 export const signIn = async () => {
   const cookie = await cookies();
-  cookie.set("accessToken", "a_token");
+  cookie.set("accessToken", "initial_token");
 };

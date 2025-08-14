@@ -5,6 +5,7 @@ import { SessionProvider } from "@/component/provider/SessionProvider";
 import { getServerSession } from "@/service/getServerSession";
 
 import "./globals.css";
+import { RefreshSession } from "@/component/RefreshSession";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -17,12 +18,12 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const mysession = await getServerSession();
-  console.log("RootLayout session", mysession);
   return (
     <html lang="en">
       <body className={`antialiased`}>
         <SessionProvider session={mysession}>
           <Header />
+          <RefreshSession />
           {children}
         </SessionProvider>
       </body>
